@@ -1,0 +1,152 @@
+CSS
+
+
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f7f5f0;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #6b8e23; /* Verde oliva acolhedor */
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* Layout Principal (Grid) */
+main {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Posts */
+.post {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.post h2 {
+    color: #4a6716;
+    margin-bottom: 5px;
+}
+
+.post .data {
+    font-size: 0.85rem;
+    color: #777;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.btn-like {
+    background: #fff0f2;
+    border: 1px solid #ffb3c1;
+    color: #d90429;
+    padding: 8px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.2s;
+}
+
+.btn-like:hover {
+    background: #ffb3c1;
+    color: white;
+}
+
+/* Barra Lateral e Formulário */
+.sidebar {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    height: fit-content;
+}
+
+.sidebar h3 {
+    color: #4a6716;
+    margin-bottom: 15px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form button {
+    width: 100%;
+    background-color: #6b8e23;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+form button:hover {
+    background-color: #55721c;
+}
+
+/* Comentários Enviados */
+.feedbacks {
+    margin-top: 30px;
+}
+
+.comment-card {
+    background: #f9f9f9;
+    padding: 10px;
+    border-left: 4px solid #6b8e23;
+    margin-bottom: 10px;
+    border-radius: 0 4px 4px 0;
+}
+
+.comment-card strong {
+    display: block;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    background-color: #333;
+    color: white;
+    font-size: 0.9rem;
+}
